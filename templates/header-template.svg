@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Sober SVG template for the monthly banner.
+  Usage:
+    1. Copy to ../assets/header-<yyyy-mm>.svg
+    2. Replace {{Month YYYY}} with the current month (e.g. "May 2026").
+    3. Do not touch anything else.
+  Dimensions: 1280x320, GitHub standard OG format.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-label="Notes on SLM — {{Month YYYY}}">
+  <rect width="1280" height="320" fill="#fafafa"/>
+
+  <rect x="80" y="80" width="40" height="3" fill="#1a1a1a"/>
+
+  <text x="80" y="170"
+        font-family="-apple-system, BlinkMacSystemFont, 'IBM Plex Sans', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+        font-size="64" font-weight="600" fill="#1a1a1a"
+        letter-spacing="-1">Notes on SLM</text>
+
+  <text x="80" y="220"
+        font-family="-apple-system, BlinkMacSystemFont, 'IBM Plex Sans', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+        font-size="32" font-weight="400" fill="#555555">{{Month YYYY}}</text>
+
+  <text x="80" y="280"
+        font-family="-apple-system, BlinkMacSystemFont, 'IBM Plex Sans', 'Inter', 'Helvetica Neue', Arial, sans-serif"
+        font-size="13" font-weight="500" fill="#888888"
+        letter-spacing="2">NOTES ON AI AND DATA · ALEXANDRA RODRÍGUEZ</text>
+
+  <rect x="80" y="296" width="1120" height="1" fill="#e0e0e0"/>
+</svg>
